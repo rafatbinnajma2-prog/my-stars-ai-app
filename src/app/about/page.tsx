@@ -6,8 +6,8 @@ import type { Metadata } from 'next';
 import { Icons } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: 'About Us | Stars AI',
-  description: 'Learn about our vision, expertise, and how we use AI to build the next generation of websites, games, and e-commerce stores.',
+  title: 'عنا | Stars AI',
+  description: 'تعرف على رؤيتنا وخبراتنا وكيف نستخدم الذكاء الاصطناعي لبناء الجيل القادم من المواقع والألعاب والمتاجر الإلكترونية.',
 };
 
 export default function AboutPage() {
@@ -15,24 +15,24 @@ export default function AboutPage() {
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          Pioneers of Building the Digital Future with AI
+          رواد بناء المستقبل الرقمي بالذكاء الاصطناعي
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          Our story in harnessing the power of artificial intelligence to launch creative solutions that exceed expectations.
+          قصتنا في تسخير قوة الذكاء الاصطناعي لإطلاق حلول إبداعية تفوق التوقعات.
         </p>
       </header>
 
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">
           <section className="mb-12">
-            <h2 className="mb-4 text-3xl font-bold">Our Vision</h2>
+            <h2 className="mb-4 text-3xl font-bold">رؤيتنا</h2>
             <p className="leading-relaxed text-muted-foreground">
-              "Stars AI" was founded on a deep belief that artificial intelligence is the main driver of the next digital revolution. We don't just build websites or games; we design smart, integrated experiences that learn and evolve. We use the most powerful and up-to-date AI-powered engines to deliver innovative solutions in web design, game development, and building e-commerce stores that offer a unique and personalized shopping experience. Our goal is to turn our clients' ideas into an advanced digital reality that redefines industry standards.
+              تأسست "Stars AI" على إيمان عميق بأن الذكاء الاصطناعي هو المحرك الرئيسي للثورة الرقمية القادمة. نحن لا نبني مجرد مواقع ويب أو ألعاب؛ بل نصمم تجارب ذكية ومتكاملة تتعلم وتتطور. نستخدم أقوى وأحدث المحركات التي تدعم الذكاء الاصطناعي لتقديم حلول مبتكرة في تصميم الويب، تطوير الألعاب، وبناء متاجر إلكترونية تقدم تجربة تسوق فريدة ومخصصة. هدفنا هو تحويل أفكار عملائنا إلى واقع رقمي متقدم يعيد تعريف معايير الصناعة.
             </p>
           </section>
 
           <section>
-            <h2 className="mb-6 text-3xl font-bold">Our Technical Expertise</h2>
+            <h2 className="mb-6 text-3xl font-bold">خبراتنا التقنية</h2>
             <div className="space-y-6">
               {skills.map((skill) => (
                 <div key={skill.name}>
@@ -50,12 +50,12 @@ export default function AboutPage() {
         <aside>
           <Card>
             <CardHeader>
-              <CardTitle>Our Academic Specialization</CardTitle>
+              <CardTitle>تخصصنا الأكاديمي</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-muted-foreground">
-              <p><strong>Master's in Artificial Intelligence</strong> - University of the Future, 2022</p>
-              <p><strong>Certified in Large Language Model (LLM) Development</strong> - 2023</p>
-              <p><strong>Certificate in AI-Enhanced Game Experience Design</strong> - 2024</p>
+              <p><strong>ماجستير في الذكاء الاصطناعي</strong> - جامعة المستقبل، 2022</p>
+              <p><strong>شهادة معتمدة في تطوير النماذج اللغوية الكبيرة (LLM)</strong> - 2023</p>
+              <p><strong>شهادة في تصميم تجربة الألعاب المعززة بالذكاء الاصطناعي</strong> - 2024</p>
             </CardContent>
           </Card>
         </aside>

@@ -6,26 +6,26 @@ import { Icons } from "@/components/icons";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Stars AI | Designing the Digital Future with AI',
-  description: 'We are experts in designing and developing websites, games, and e-commerce stores using the most powerful AI engines to achieve exceptional results.',
+  title: 'Stars AI | نصمم المستقبل الرقمي بالذكاء الاصطناعي',
+  description: 'نحن خبراء في تصميم وتطوير المواقع، الألعاب، والمتاجر الإلكترونية باستخدام أقوى محركات الذكاء الاصطناعي لتحقيق نتائج استثنائية.',
 };
 
 export default function Home() {
   const strengths = [
     {
       icon: <BrainCircuit className="h-10 w-10 text-primary" />,
-      title: "Advanced AI Engines",
-      description: "We use the latest AI models and engines to build dynamic and intelligent solutions that surpass traditional ones."
+      title: "محركات ذكاء اصطناعي متقدمة",
+      description: "نستخدم أحدث نماذج ومحركات الذكاء الاصطناعي لبناء حلول ديناميكية وذكية تتفوق على الحلول التقليدية."
     },
     {
       icon: <Gamepad2 className="h-10 w-10 text-primary" />,
-      title: "Immersive Gaming Experiences",
-      description: "We design unique games with intelligent character behavior, dynamic worlds, and challenges that adapt to your play style thanks to AI."
+      title: "تجارب ألعاب غامرة",
+      description: "نصمم ألعابًا فريدة بسلوك شخصيات ذكي، عوالم ديناميكية، وتحديات تتكيف مع أسلوب لعبك بفضل الذكاء الاصطناعي."
     },
     {
       icon: <Store className="h-10 w-10 text-primary" />,
-      title: "Smart E-commerce Stores",
-      description: "We develop e-commerce stores that offer personalized product recommendations, smart search, and a unique shopping experience for each user."
+      title: "متاجر إلكترونية ذكية",
+      description: "نطور متاجر إلكترونية تقدم توصيات منتجات مخصصة، بحث ذكي، وتجربة تسوق فريدة لكل مستخدم."
     }
   ];
 
@@ -36,13 +36,13 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="space-y-6 text-center md:text-right">
               <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
-                We Design the Digital Future with Artificial Intelligence
+                نصمم المستقبل الرقمي بالذكاء الاصطناعي
               </h1>
               <p className="text-lg text-muted-foreground md:text-xl">
-                We specialize in building innovative websites, games, and e-commerce stores, powered by the strongest and latest AI engines.
+                نحن متخصصون في بناء المواقع، الألعاب، والمتاجر الإلكترونية المبتكرة، مدعومة بأقوى وأحدث محركات الذكاء الاصطناعي.
               </p>
               <Button asChild size="lg" className="mt-4">
-                <Link href="/contact">Start Your Project With Us</Link>
+                <Link href="/contact">ابدأ مشروعك معنا</Link>
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
@@ -55,8 +55,8 @@ export default function Home() {
       <section className="w-full py-20 md:py-28">
         <div className="container mx-auto max-w-7xl px-4">
           <div className="mb-12 text-center">
-            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Why Choose "Stars AI"?</h2>
-            <p className="mt-4 text-lg text-muted-foreground">We merge creativity with the latest AI technologies to achieve exceptional results.</p>
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">لماذا تختار "Stars AI"؟</h2>
+            <p className="mt-4 text-lg text-muted-foreground">نحن ندمج الإبداع مع أحدث تقنيات الذكاء الاصطناعي لتحقيق نتائج استثنائية.</p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
             {strengths.map((strength, index) => (

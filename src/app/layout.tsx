@@ -8,8 +8,8 @@ import { cn } from '@/lib/utils';
 import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
-  title: 'Stars AI | AI-Powered Websites, Games, and E-commerce',
-  description: 'We use the most powerful and modern AI engines to design and develop innovative websites, games, and e-commerce stores.',
+  title: 'Stars AI | تصميم المواقع، الألعاب، والمتاجر الإلكترونية بالذكاء الاصطناعي',
+  description: 'نستخدم أقوى وأحدث محركات الذكاء الاصطناعي لتصميم وتطوير مواقع ويب، ألعاب، ومتاجر إلكترونية مبتكرة.',
 };
 
 const literata = Literata({
