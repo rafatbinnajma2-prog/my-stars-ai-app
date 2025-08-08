@@ -25,6 +25,7 @@ export default function AboutPage() {
     { component: Icons.logo10, name: 'مكعب البيانات' },
     { component: Icons.logo11, name: 'المكعب النجمي' },
     { component: Icons.logo12, name: 'مكعب الطاقة' },
+    { component: Icons.logo13, name: 'الدب الأكبر' },
   ];
 
   return (

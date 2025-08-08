@@ -109,7 +109,7 @@ export const Icons = {
   logo8: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
       <rect width="256" height="256" fill="none"/>
-      <path d="M128,24,100,100,24,128l76,28L128,232l28-76,76-28-76-28Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <path d="M128,24,100,100,24,128l76,28,28,76,28-76,76-28-76-28Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
     </svg>
   ),
   logo9: (props: SVGProps<SVGSVGElement>) => (
@@ -156,6 +156,19 @@ export const Icons = {
       <path d="M144,72,216,128" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
       <path d="M40,128,112,184" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
       <path d="M128,24,100,100,24,128l76,28,28,76,28-76,76-28-76-28Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+    </svg>
+  ),
+  logo13: (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
+      <rect width="256" height="256" fill="none"/>
+      <path d="M56,88,32,40,88,56l48,40,56-32,40,80L168,168Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <circle cx="56" cy="88" r="12" fill="currentColor"/>
+      <circle cx="32" cy="40" r="12" fill="currentColor"/>
+      <circle cx="88" cy="56" r="12" fill="currentColor"/>
+      <circle cx="136" cy="96" r="12" fill="currentColor"/>
+      <circle cx="192" cy="64" r="12" fill="currentColor"/>
+      <circle cx="232" cy="144" r="12" fill="currentColor"/>
+      <circle cx="168" cy="168" r="12" fill="currentColor"/>
     </svg>
   ),
 };
