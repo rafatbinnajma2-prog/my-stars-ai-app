@@ -186,15 +186,28 @@ export const Icons = {
   ),
   logo15: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
-      <g transform="translate(0, -5)">
-        <polygon points="50,23 2,39 2,71 50,87 98,71 98,39" fill="none" />
-        <polygon points="50,23 2,39 50,55" fill="#4285F4" opacity="0.8" />
-        <polygon points="50,23 98,39 50,55" fill="#FBC400" opacity="0.8" />
-        <polygon points="2,39 2,71 50,87 50,55" fill="#9333ea" opacity="0.8" />
-        <polygon points="98,39 98,71 50,87 50,55" fill="#EA4335" opacity="0.8" />
-        <polygon points="2,71 50,87 50,55" fill="#f97316" opacity="0.8" />
-        <polygon points="2,71 2,39 50,55" fill="#9333ea" opacity="0.8" />
-        <polygon points="50,55 98,39 98,71" fill="#EA4335" opacity="0.8" />
+      <g transform="translate(0, -5) scale(0.95)">
+        <g transform="translate(0, -4)">
+          <polygon points="50,23 2,39 50,55" fill="#4285F4" opacity="0.8" />
+        </g>
+        <g transform="translate(4, 0)">
+          <polygon points="50,23 98,39 50,55" fill="#FBC400" opacity="0.8" />
+        </g>
+        <g transform="translate(-4, 4)">
+          <polygon points="2,39 2,71 50,87 50,55" fill="#9333ea" opacity="0.8" />
+        </g>
+        <g transform="translate(4, 4)">
+          <polygon points="98,39 98,71 50,87 50,55" fill="#EA4335" opacity="0.8" />
+        </g>
+        <g transform="translate(-4, 4)">
+          <polygon points="2,71 50,87 50,55" fill="#f97316" opacity="0.8" />
+        </g>
+        <g transform="translate(-4, 4)">
+          <polygon points="2,71 2,39 50,55" fill="#9333ea" opacity="0.8" />
+        </g>
+        <g transform="translate(4, 4)">
+          <polygon points="50,55 98,39 98,71" fill="#EA4335" opacity="0.8" />
+        </g>
       </g>
     </svg>
   ),
