@@ -6,8 +6,8 @@ import { Icons } from "@/components/icons";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Stars AI | نصمم المستقبل الرقمي بالذكاء الاصطناعي',
-  description: 'نحن خبراء في تصميم وتطوير المواقع، الألعاب، والمتاجر الإلكترونية باستخدام أقوى محركات الذكاء الاصطناعي لتحقيق نتائج استثنائية.',
+  title: 'Stars AI | تصميم المواقع، الألعاب، والمتاجر الإلكترونية بالذكاء الاصطناعي',
+  description: 'نستخدم أقوى وأحدث محركات الذكاء الاصطناعي لتصميم وتطوير مواقع ويب، ألعاب، ومتاجر إلكترونية مبتكرة.',
 };
 
 export default function Home() {
@@ -46,7 +46,7 @@ export default function Home() {
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
-              <Icons.logo className="h-80 w-80 text-primary shadow-2xl md:h-[400px] md:w-[400px]" />
+              <Icons.logo className="h-60 w-60 text-primary shadow-2xl md:h-[300px] md:w-[300px]" />
             </div>
           </div>
         </div>
