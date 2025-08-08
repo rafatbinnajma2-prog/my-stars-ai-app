@@ -3,6 +3,25 @@ import type { SVGProps } from 'react';
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
+        <rect width="256" height="256" fill="none"/>
+        <path d="M88,134.4,40,160l88,48,88-48-48-25.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M128,208V124a12,12,0,0,0-6-10.4L40,64,128,16l88,48-82,47.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <polygon points="128 124 216 72 128 16 40 64 128 124" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+    </svg>
+  ),
+  logo2: (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
+        <rect width="256" height="256" fill="none"/>
+        <path d="M128,216a88,88,0,0,0,88-88" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M128,216V40a88,88,0,0,1,0,176" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M128,40a88,88,0,0,0,0,176" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <line x1="128" y1="128" x2="216" y2="128" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M184,72a40,40,0,0,1-80,0" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M184,184a40,40,0,0,0-80,0" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+    </svg>
+  ),
+  logo3: (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
       <rect width="256" height="256" fill="none" />
       <path
         d="M89.2,216a96,96,0,1,1,96-96"
@@ -38,26 +57,7 @@ export const Icons = {
       />
     </svg>
   ),
-  logo2: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
-        <rect width="256" height="256" fill="none"/>
-        <path d="M128,216a88,88,0,0,0,88-88" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M128,216V40a88,88,0,0,1,0,176" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M128,40a88,88,0,0,0,0,176" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <line x1="128" y1="128" x2="216" y2="128" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M184,72a40,40,0,0,1-80,0" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M184,184a40,40,0,0,0-80,0" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-    </svg>
-  ),
-  logo3: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
-        <rect width="256" height="256" fill="none"/>
-        <path d="M88,134.4,40,160l88,48,88-48-48-25.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M128,208V124a12,12,0,0,0-6-10.4L40,64,128,16l88,48-82,47.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <polygon points="128 124 216 72 128 16 40 64 128 124" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-    </svg>
-  ),
-    logo4: (props: SVGProps<SVGSVGElement>) => (
+  logo4: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
         <rect width="256" height="256" fill="none"/>
         <path d="M168,48.2a96,96,0,1,1-80,0" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
