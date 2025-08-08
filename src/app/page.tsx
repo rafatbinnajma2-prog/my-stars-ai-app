@@ -1,9 +1,9 @@
-import Image from "next/image";
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BrainCircuit, Gamepad2, Store } from "lucide-react";
 import type { Metadata } from 'next';
+import { Icons } from "@/components/icons";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: 'رواد الذكاء | نصمم المستقبل الرقمي بالذكاء الاصطناعي',
@@ -46,15 +46,7 @@ export default function Home() {
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
-              <Image
-                src="https://placehold.co/500x500.png"
-                alt="تمثيل للذكاء الاصطناعي والابتكار"
-                width={500}
-                height={500}
-                priority
-                className="h-80 w-80 rounded-full object-cover shadow-2xl md:h-[400px] md:w-[400px]"
-                data-ai-hint="AI innovation abstract"
-              />
+              <Icons.logo4 className="h-80 w-80 text-primary shadow-2xl md:h-[400px] md:w-[400px]" />
             </div>
           </div>
         </div>
