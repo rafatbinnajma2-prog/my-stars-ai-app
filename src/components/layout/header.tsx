@@ -11,12 +11,12 @@ import { cn } from '@/lib/utils';
 import { ThemeToggle } from '@/components/theme-toggle';
 
 const navLinks = [
-  { href: '/', label: 'الرئيسية' },
-  { href: '/about', label: 'عنا' },
-  { href: '/portfolio', label: 'أعمالنا' },
-  { href: '/services', label: 'خدماتنا' },
-  { href: '/blog', label: 'المدونة' },
-  { href: '/contact', label: 'تواصل معنا' },
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/portfolio', label: 'Portfolio' },
+  { href: '/services', label: 'Services' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/contact', label: 'Contact Us' },
 ];
 
 export function Header() {
@@ -43,8 +43,8 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <Icons.logo className="h-6 w-6 text-primary" />
-          <span className="font-headline text-lg font-bold">رواد الذكاء</span>
+          <Icons.logo4 className="h-6 w-6 text-primary" />
+          <span className="font-headline text-lg font-bold">Stars AI</span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
@@ -58,16 +58,16 @@ export function Header() {
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
                   <Menu className="h-6 w-6" />
-                  <span className="sr-only">فتح القائمة</span>
+                  <span className="sr-only">Open Menu</span>
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-full max-w-sm p-6">
                 <SheetHeader>
-                  <SheetTitle className="sr-only">القائمة</SheetTitle>
+                  <SheetTitle className="sr-only">Menu</SheetTitle>
                 </SheetHeader>
                 <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                  <Icons.logo className="h-6 w-6 text-primary" />
-                  <span className="font-headline text-lg font-bold">رواد الذكاء</span>
+                  <Icons.logo4 className="h-6 w-6 text-primary" />
+                  <span className="font-headline text-lg font-bold">Stars AI</span>
                 </Link>
                 <nav className="flex flex-col gap-6">
                   {renderNavLinks(true)}
