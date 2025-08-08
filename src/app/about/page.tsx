@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
 
   const logos = [
-    { component: Icons.logo, name: 'المكعب (الحالي)' },
+    { component: Icons.logo, name: 'المكعب' },
     { component: Icons.logo2, name: 'العقل الإلكتروني' },
     { component: Icons.logo3, name: 'البصمة الذكية' },
     { component: Icons.logo4, name: 'النواة الرقمية' },
@@ -21,6 +21,10 @@ export default function AboutPage() {
     { component: Icons.logo6, name: 'سديم الذكاء' },
     { component: Icons.logo7, name: 'دارة النجوم' },
     { component: Icons.logo8, name: 'نجمة البكسل' },
+    { component: Icons.logo9, name: 'المكعب الرقمي' },
+    { component: Icons.logo10, name: 'مكعب البيانات' },
+    { component: Icons.logo11, name: 'المكعب النجمي' },
+    { component: Icons.logo12, name: 'مكعب الطاقة' },
   ];
 
   return (
