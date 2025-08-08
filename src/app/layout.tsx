@@ -8,8 +8,8 @@ import { cn } from '@/lib/utils';
 import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
-  title: 'واحتي الرقمية | مطور ومصمم مواقع',
-  description: 'موقعي الشخصي لعرض أعمالي وخدماتي في مجال تطوير وتصميم المواقع.',
+  title: 'مطور ومصمم مواقع | حول أفكارك إلى حقيقة',
+  description: 'أساعدك على بناء حضور رقمي قوي من خلال تصميم وتطوير مواقع وتطبيقات ويب مبتكرة وجذابة.',
 };
 
 const literata = Literata({

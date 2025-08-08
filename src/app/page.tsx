@@ -2,30 +2,30 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Code, Palette, Rocket } from "lucide-react";
+import { Code, Palette, Rocket, Lightbulb, TrendingUp, Users } from "lucide-react";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'الرئيسية | واحتي الرقمية',
-  description: 'مطور برامج ومصمم واجهات مبتكر، متخصص في بناء تجارب رقمية فريدة.',
+  title: 'الرئيسية | مطور ومصمم مواقع',
+  description: 'أهلاً بك في عالمي الرقمي. أنا هنا لمساعدتك في تحويل فكرتك إلى واقع ملموس من خلال تطوير وتصميم مواقع وتطبيقات ويب استثنائية.',
 };
 
 export default function Home() {
-  const skills = [
+  const strengths = [
     {
-      icon: <Code className="h-10 w-10 text-primary" />,
-      title: "تطوير الويب",
-      description: "بناء تطبيقات ويب حديثة وسريعة الاستجابة باستخدام أحدث التقنيات."
+      icon: <Lightbulb className="h-10 w-10 text-primary" />,
+      title: "خبرة متخصصة",
+      description: "أمتلك سنوات من الخبرة في بناء حلول برمجية مبتكرة تلبي احتياجات عملائي بدقة."
     },
     {
-      icon: <Palette className="h-10 w-10 text-primary" />,
-      title: "تصميم الواجهات",
-      description: "تصميم واجهات مستخدم جذابة وسهلة الاستخدام تركز على تجربة المستخدم."
+      icon: <TrendingUp className="h-10 w-10 text-primary" />,
+      title: "جودة واحترافية",
+      description: "ألتزم بأعلى معايير الجودة في كل مشروع، مع التركيز على كتابة كود نظيف وقابل للتطوير."
     },
     {
-      icon: <Rocket className="h-10 w-10 text-primary" />,
-      title: "تحسين الأداء",
-      description: "تحسين سرعة وأداء المواقع لتحقيق أفضل النتائج في محركات البحث."
+      icon: <Users className="h-10 w-10 text-primary" />,
+      title: "تواصل فعال",
+      description: "أؤمن بأهمية التواصل المستمر والشفاف مع العميل لضمان تحقيق رؤيته بنجاح."
     }
   ];
 
@@ -36,24 +36,24 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="space-y-6 text-center md:text-right">
               <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
-                مطور برامج مبتكر
+                أهلاً بك في عالمي الرقمي
               </h1>
               <p className="text-lg text-muted-foreground md:text-xl">
-                أهلاً بك في واحتي الرقمية، حيث أحول الأفكار إلى حلول برمجية أنيقة وفعالة.
+                أنا هنا لمساعدتك في تحويل فكرتك إلى واقع ملموس من خلال تطوير وتصميم مواقع وتطبيقات ويب استثنائية.
               </p>
               <Button asChild size="lg" className="mt-4">
-                <Link href="/portfolio">اكتشف أعمالي</Link>
+                <Link href="/contact">تواصل معي الآن</Link>
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
               <Image
                 src="https://placehold.co/500x500.png"
-                alt="صورة شخصية"
+                alt="صورة احترافية لمطور"
                 width={500}
                 height={500}
                 priority
                 className="h-80 w-80 rounded-full object-cover shadow-2xl md:h-[400px] md:w-[400px]"
-                data-ai-hint="professional portrait"
+                data-ai-hint="professional portrait developer"
               />
             </div>
           </div>
@@ -63,18 +63,18 @@ export default function Home() {
       <section className="w-full py-20 md:py-28">
         <div className="container mx-auto max-w-7xl px-4">
           <div className="mb-12 text-center">
-            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">نظرة عامة على مهاراتي</h2>
-            <p className="mt-4 text-lg text-muted-foreground">أبرز التقنيات والخدمات التي أتقنها وأقدمها.</p>
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">لماذا تختارني؟</h2>
+            <p className="mt-4 text-lg text-muted-foreground">أقدم لك مزيجاً من الخبرة التقنية، الالتزام بالجودة، والتواصل الفعّال.</p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-            {skills.map((skill, index) => (
+            {strengths.map((strength, index) => (
               <Card key={index} className="transform-gpu text-center transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
                 <CardHeader className="items-center">
-                  {skill.icon}
+                  {strength.icon}
                 </CardHeader>
                 <CardContent>
-                  <CardTitle className="mb-2 font-headline text-xl">{skill.title}</CardTitle>
-                  <p className="text-muted-foreground">{skill.description}</p>
+                  <CardTitle className="mb-2 font-headline text-xl">{strength.title}</CardTitle>
+                  <p className="text-muted-foreground">{strength.description}</p>
                 </CardContent>
               </Card>
             ))}

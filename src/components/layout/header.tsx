@@ -12,11 +12,11 @@ import { ThemeToggle } from '@/components/theme-toggle';
 
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
-  { href: '/about', label: 'من أنا' },
-  { href: '/portfolio', label: 'أعمالي' },
-  { href: '/services', label: 'خدماتي' },
+  { href: '/about', label: 'عني' },
+  { href: '/portfolio', label: 'المشاريع' },
+  { href: '/services', label: 'الخدمات' },
   { href: '/blog', label: 'المدونة' },
-  { href: '/contact', label: 'اتصل بي' },
+  { href: '/contact', label: 'تواصل معي' },
 ];
 
 export function Header() {
