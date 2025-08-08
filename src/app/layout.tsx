@@ -35,7 +35,7 @@ export default function RootLayout({
       <body className={cn("font-body bg-background text-foreground antialiased min-h-screen flex flex-col")}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
+          defaultTheme="dark"
           enableSystem
           disableTransitionOnChange
         >
