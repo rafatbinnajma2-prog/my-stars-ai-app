@@ -46,7 +46,7 @@ export default function Home() {
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
-              <Icons.logo4 className="h-80 w-80 text-primary shadow-2xl md:h-[400px] md:w-[400px]" />
+              <Icons.logo className="h-80 w-80 text-primary shadow-2xl md:h-[400px] md:w-[400px]" />
             </div>
           </div>
         </div>
