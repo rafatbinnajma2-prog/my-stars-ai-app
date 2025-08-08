@@ -17,6 +17,10 @@ export default function AboutPage() {
     { component: Icons.logo2, name: 'العقل الإلكتروني' },
     { component: Icons.logo3, name: 'البصمة الذكية' },
     { component: Icons.logo4, name: 'النواة الرقمية' },
+    { component: Icons.logo5, name: 'النجم الرقمي' },
+    { component: Icons.logo6, name: 'سديم الذكاء' },
+    { component: Icons.logo7, name: 'دارة النجوم' },
+    { component: Icons.logo8, name: 'نجمة البكسل' },
   ];
 
   return (
