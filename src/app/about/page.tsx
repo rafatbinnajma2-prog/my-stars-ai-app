@@ -3,6 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { skills } from "@/lib/data";
 import type { Metadata } from 'next';
+import { Icons } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: 'من نحن | رواد الذكاء',
@@ -10,6 +11,13 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const logos = [
+    { component: Icons.logo, name: 'الشعار الأصلي' },
+    { component: Icons.logo2, name: 'العقل الإلكتروني' },
+    { component: Icons.logo3, name: 'النواة الرقمية' },
+    { component: Icons.logo4, name: 'البصمة الذكية' },
+  ];
+
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
@@ -67,6 +75,18 @@ export default function AboutPage() {
           </Card>
         </aside>
       </div>
+
+      <section className="mt-20">
+        <h2 className="mb-8 text-center text-3xl font-bold">اختر شعارك المفضل</h2>
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {logos.map((logo, index) => (
+            <Card key={index} className="flex flex-col items-center justify-center p-6">
+              <logo.component className="h-24 w-24 text-primary" />
+              <CardTitle className="mt-4 text-xl">{logo.name}</CardTitle>
+            </Card>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
