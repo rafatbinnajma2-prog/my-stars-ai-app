@@ -12,11 +12,11 @@ import { ThemeToggle } from '@/components/theme-toggle';
 
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
-  { href: '/about', label: 'عني' },
-  { href: '/portfolio', label: 'أعمالي' },
-  { href: '/services', label: 'الخدمات' },
+  { href: '/about', label: 'عنا' },
+  { href: '/portfolio', label: 'أعمالنا' },
+  { href: '/services', label: 'خدماتنا' },
   { href: '/blog', label: 'المدونة' },
-  { href: '/contact', label: 'تواصل معي' },
+  { href: '/contact', label: 'تواصل معنا' },
 ];
 
 export function Header() {
@@ -44,7 +44,7 @@ export function Header() {
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Icons.logo className="h-6 w-6 text-primary" />
-          <span className="font-headline text-lg font-bold">واحتي الرقمية</span>
+          <span className="font-headline text-lg font-bold">رواد الذكاء</span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
@@ -67,7 +67,7 @@ export function Header() {
                 </SheetHeader>
                 <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Icons.logo className="h-6 w-6 text-primary" />
-                  <span className="font-headline text-lg font-bold">واحتي الرقمية</span>
+                  <span className="font-headline text-lg font-bold">رواد الذكاء</span>
                 </Link>
                 <nav className="flex flex-col gap-6">
                   {renderNavLinks(true)}

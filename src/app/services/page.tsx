@@ -6,8 +6,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'خدماتي | واحتي الرقمية',
-  description: 'اكتشف الخدمات التي أقدمها في مجالات تطوير الويب، التصميم، وتحسين محركات البحث.',
+  title: 'خدماتنا | رواد الذكاء',
+  description: 'اكتشف خدماتنا المتطورة في تصميم وتطوير المواقع، الألعاب، والمتاجر الإلكترونية باستخدام أحدث محركات الذكاء الاصطناعي.',
 };
 
 export default function ServicesPage() {
@@ -15,10 +15,10 @@ export default function ServicesPage() {
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          الخدمات التي أقدمها
+          حلول ذكية لأعمالك
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          حلول مصممة خصيصًا لتلبية احتياجاتك وتحقيق أهدافك الرقمية.
+          نقدم خدمات تصميم وتطوير تعتمد على الذكاء الاصطناعي لإطلاق العنان لإمكانيات مشروعك.
         </p>
       </header>
 
@@ -39,8 +39,8 @@ export default function ServicesPage() {
 
       <section id="pricing" className="mb-20">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">باقات الأسعار</h2>
-          <p className="mt-4 text-lg text-muted-foreground">خيارات مرنة تناسب مختلف أحجام المشاريع والميزانيات.</p>
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">باقاتنا الذكية</h2>
+          <p className="mt-4 text-lg text-muted-foreground">خيارات مرنة ومصممة لتناسب المشاريع التي تسعى للريادة والابتكار.</p>
         </div>
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           {pricingTiers.map((tier) => (
@@ -58,7 +58,7 @@ export default function ServicesPage() {
                 ))}
               </CardContent>
               <CardFooter>
-                <Button className="w-full">اطلب الآن</Button>
+                <Button className="w-full">اختر الباقة</Button>
               </CardFooter>
             </Card>
           ))}
@@ -68,7 +68,7 @@ export default function ServicesPage() {
       <section id="faq">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">أسئلة شائعة</h2>
-          <p className="mt-4 text-lg text-muted-foreground">إجابات على بعض الاستفسارات التي قد تكون لديك.</p>
+          <p className="mt-4 text-lg text-muted-foreground">إجابات لاستفساراتكم حول خدماتنا المعتمدة على الذكاء الاصطناعي.</p>
         </div>
         <Accordion type="single" collapsible className="w-full max-w-3xl mx-auto">
           {faqs.map((faq, index) => (

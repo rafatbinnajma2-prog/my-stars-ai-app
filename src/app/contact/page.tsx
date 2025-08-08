@@ -31,13 +31,11 @@ export default function ContactPage() {
     });
 
     async function onSubmit(values: z.infer<typeof formSchema>) {
-        // Here you would typically send the data to your backend or a serverless function.
-        // For this example, we'll just simulate a successful submission.
         console.log(values);
         
         toast({
-          title: "تم إرسال رسالتك!",
-          description: "شكرًا لتواصلك. سأقوم بالرد في أقرب وقت ممكن.",
+          title: "تم إرسال رسالتك بنجاح!",
+          description: "شكرًا لاهتمامك. سيتواصل معك أحد خبرائنا قريبًا.",
         });
 
         form.reset();
@@ -47,17 +45,17 @@ export default function ContactPage() {
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-12 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          تواصل معي
+          لنبدأ مشروعك القادم
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          هل لديك سؤال أو مشروع؟ لا تتردد في التواصل.
+          هل لديك فكرة مبتكرة؟ نحن هنا لنحولها إلى حقيقة باستخدام قوة الذكاء الاصطناعي.
         </p>
       </header>
 
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle>أرسل رسالة</CardTitle>
+            <CardTitle>أرسل استفسارك</CardTitle>
           </CardHeader>
           <CardContent>
             <Form {...form}>
@@ -67,7 +65,7 @@ export default function ContactPage() {
                   name="name"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>الاسم</FormLabel>
+                      <FormLabel>الاسم الكامل</FormLabel>
                       <FormControl>
                         <Input placeholder="اسمك الكامل" {...field} />
                       </FormControl>
@@ -80,7 +78,7 @@ export default function ContactPage() {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>البريد الإلكتروني</FormLabel>
+                      <FormLabel>بريدك الإلكتروني</FormLabel>
                       <FormControl>
                         <Input type="email" placeholder="example@email.com" {...field} />
                       </FormControl>
@@ -93,16 +91,16 @@ export default function ContactPage() {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>رسالتك</FormLabel>
+                      <FormLabel>صف مشروعك</FormLabel>
                       <FormControl>
-                        <Textarea placeholder="اكتب رسالتك هنا..." rows={6} {...field} />
+                        <Textarea placeholder="أخبرنا عن فكرتك، متطلباتك، وأهدافك..." rows={6} {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
                 <Button type="submit" disabled={form.formState.isSubmitting}>
-                   {form.formState.isSubmitting ? 'جار الإرسال...' : 'إرسال'}
+                   {form.formState.isSubmitting ? 'جار الإرسال...' : 'إرسال الطلب'}
                    {!form.formState.isSubmitting && <Send className="mr-2 h-4 w-4" />}
                 </Button>
               </form>
@@ -113,12 +111,12 @@ export default function ContactPage() {
         <div className="space-y-8">
           <Card>
             <CardHeader>
-              <CardTitle>معلومات الاتصال</CardTitle>
+              <CardTitle>معلومات التواصل</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-primary" />
-                <span className="text-muted-foreground">contact@mydigitaloasis.com</span>
+                <span className="text-muted-foreground">projects@pioneersofai.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-primary" />
@@ -126,7 +124,7 @@ export default function ContactPage() {
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="h-5 w-5 text-primary" />
-                <span className="text-muted-foreground">المدينة الرقمية، العالم</span>
+                <span className="text-muted-foreground">واحة التكنولوجيا، دبي، الإمارات</span>
               </div>
             </CardContent>
           </Card>
@@ -135,9 +133,9 @@ export default function ContactPage() {
                 src="https://placehold.co/600x400.png"
                 width={600}
                 height={400}
-                alt="خريطة الموقع"
+                alt="خريطة مقر الشركة"
                 className="w-full object-cover"
-                data-ai-hint="map location"
+                data-ai-hint="map location office"
             />
           </div>
         </div>

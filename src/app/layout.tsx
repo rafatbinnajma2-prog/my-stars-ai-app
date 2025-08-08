@@ -8,8 +8,8 @@ import { cn } from '@/lib/utils';
 import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
-  title: 'مطور ومصمم مواقع | حول أفكارك إلى حقيقة',
-  description: 'أساعدك على بناء حضور رقمي قوي من خلال تصميم وتطوير مواقع وتطبيقات ويب مبتكرة وجذابة.',
+  title: 'رواد الذكاء | مواقع، ألعاب، ومتاجر إلكترونية معززة بالـ AI',
+  description: 'نحن نستخدم أقوى وأحدث المحركات التي تدعم الذكاء الاصطناعي لتصميم وتطوير مواقع، ألعاب، ومتاجر إلكترونية مبتكرة.',
 };
 
 const literata = Literata({

@@ -2,30 +2,30 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Code, Palette, Rocket, Lightbulb, TrendingUp, Users } from "lucide-react";
+import { BrainCircuit, Gamepad2, Store } from "lucide-react";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'الرئيسية | مطور ومصمم مواقع',
-  description: 'أهلاً بك في عالمي الرقمي. أنا هنا لمساعدتك في تحويل فكرتك إلى واقع ملموس من خلال تطوير وتصميم مواقع وتطبيقات ويب استثنائية.',
+  title: 'رواد الذكاء | نصمم المستقبل الرقمي بالذكاء الاصطناعي',
+  description: 'نحن خبراء في تصميم وتطوير المواقع، الألعاب، والمتاجر الإلكترونية باستخدام أقوى محركات الذكاء الاصطناعي لتحقيق نتائج استثنائية.',
 };
 
 export default function Home() {
   const strengths = [
     {
-      icon: <Lightbulb className="h-10 w-10 text-primary" />,
-      title: "خبرة متخصصة",
-      description: "أمتلك سنوات من الخبرة في بناء حلول برمجية مبتكرة تلبي احتياجات عملائي بدقة."
+      icon: <BrainCircuit className="h-10 w-10 text-primary" />,
+      title: "محركات AI متطورة",
+      description: "نستخدم أحدث نماذج ومحركات الذكاء الاصطناعي لبناء حلول ديناميكية وذكية تتجاوز الحلول التقليدية."
     },
     {
-      icon: <TrendingUp className="h-10 w-10 text-primary" />,
-      title: "جودة واحترافية",
-      description: "ألتزم بأعلى معايير الجودة في كل مشروع، مع التركيز على كتابة كود نظيف وقابل للتطوير."
+      icon: <Gamepad2 className="h-10 w-10 text-primary" />,
+      title: "تجارب ألعاب غامرة",
+      description: "نصمم ألعابًا فريدة مع سلوك شخصيات ذكي، عوالم متغيرة، وتحديات تتكيف مع أسلوب لعبك بفضل الذكاء الاصطناعي."
     },
     {
-      icon: <Users className="h-10 w-10 text-primary" />,
-      title: "تواصل فعال",
-      description: "أؤمن بأهمية التواصل المستمر والشفاف مع العميل لضمان تحقيق رؤيته بنجاح."
+      icon: <Store className="h-10 w-10 text-primary" />,
+      title: "متاجر إلكترونية ذكية",
+      description: "نطور متاجر إلكترونية تقدم توصيات منتجات مخصصة، بحث ذكي، وتجربة تسوق فريدة لكل مستخدم."
     }
   ];
 
@@ -36,24 +36,24 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="space-y-6 text-center md:text-right">
               <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
-                أهلاً بك في عالمي الرقمي
+                نصمم المستقبل الرقمي بالذكاء الاصطناعي
               </h1>
               <p className="text-lg text-muted-foreground md:text-xl">
-                أنا هنا لمساعدتك في تحويل فكرتك إلى واقع ملموس من خلال تطوير وتصميم مواقع وتطبيقات ويب استثنائية.
+                نحن متخصصون في بناء مواقع، ألعاب، ومتاجر إلكترونية مبتكرة، مدعومة بأقوى وأحدث محركات الذكاء الاصطناعي.
               </p>
               <Button asChild size="lg" className="mt-4">
-                <Link href="/contact">تواصل معي الآن</Link>
+                <Link href="/contact">ابدأ مشروعك معنا</Link>
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
               <Image
                 src="https://placehold.co/500x500.png"
-                alt="صورة احترافية لمطور"
+                alt="تمثيل للذكاء الاصطناعي والابتكار"
                 width={500}
                 height={500}
                 priority
                 className="h-80 w-80 rounded-full object-cover shadow-2xl md:h-[400px] md:w-[400px]"
-                data-ai-hint="professional portrait developer"
+                data-ai-hint="AI innovation abstract"
               />
             </div>
           </div>
@@ -63,8 +63,8 @@ export default function Home() {
       <section className="w-full py-20 md:py-28">
         <div className="container mx-auto max-w-7xl px-4">
           <div className="mb-12 text-center">
-            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">لماذا تختارني؟</h2>
-            <p className="mt-4 text-lg text-muted-foreground">أقدم لك مزيجاً من الخبرة التقنية، الالتزام بالجودة، والتواصل الفعّال.</p>
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">لماذا تختار "رواد الذكاء"؟</h2>
+            <p className="mt-4 text-lg text-muted-foreground">نحن ندمج الإبداع مع أحدث تقنيات الذكاء الاصطناعي لتحقيق نتائج استثنائية.</p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
             {strengths.map((strength, index) => (

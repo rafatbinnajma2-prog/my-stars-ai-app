@@ -5,8 +5,8 @@ import { skills } from "@/lib/data";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'من أنا | واحتي الرقمية',
-  description: 'تعرف على قصتي المهنية، مهاراتي، والخبرات التي أمتلكها في مجال تطوير وتصميم المواقع.',
+  title: 'من نحن | رواد الذكاء',
+  description: 'تعرف على رؤيتنا، خبراتنا، وكيف نستخدم الذكاء الاصطناعي لبناء الجيل القادم من المواقع، الألعاب، والمتاجر الإلكترونية.',
 };
 
 export default function AboutPage() {
@@ -14,24 +14,24 @@ export default function AboutPage() {
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-          رحلتي في عالم التكنولوجيا
+          رواد بناء المستقبل الرقمي بالذكاء الاصطناعي
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          قصة شغفي بالبرمجة والتصميم، وكيف أساهم في بناء مستقبل رقمي أفضل.
+          قصتنا في تسخير قوة الذكاء الاصطناعي لإطلاق حلول إبداعية تتجاوز التوقعات.
         </p>
       </header>
 
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">
           <section className="mb-12">
-            <h2 className="mb-4 text-3xl font-bold">قصتي</h2>
+            <h2 className="mb-4 text-3xl font-bold">رؤيتنا</h2>
             <p className="leading-relaxed text-muted-foreground">
-              منذ صغري وأنا مفتون بعالم الحواسيب وكيفية عملها. بدأ شغفي بالبرمجة في سن مبكرة، حيث كنت أقضي ساعات في تعلم لغات البرمجة وتصميم المواقع البسيطة. مع مرور الوقت، تحول هذا الشغف إلى مسيرة مهنية، قادتني إلى العمل على مشاريع متنوعة وملهمة ساهمت في صقل مهاراتي وتوسيع رؤيتي. أؤمن بأن التكنولوجيا هي أداة قوية يمكنها حل المشكلات وتحسين حياة الناس، وهذا هو الدافع الرئيسي وراء كل سطر برمجي أكتبه وكل تصميم أبتكره.
+              تأسست "رواد الذكاء" على إيمان عميق بأن الذكاء الاصطناعي هو المحرك الأساسي للثورة الرقمية القادمة. نحن لا نكتفي ببناء مواقع أو ألعاب، بل نصمم تجارب ذكية ومتكاملة تتعلم وتتطور. نستخدم أقوى وأحدث المحركات التي تدعم الذكاء الاصطناعي لتقديم حلول مبتكرة في تصميم المواقع، تطوير الألعاب، وبناء المتاجر الإلكترونية التي تقدم تجربة تسوق فريدة ومخصصة. هدفنا هو تحويل أفكار عملائنا إلى واقع رقمي متطور يعيد تعريف معايير الصناعة.
             </p>
           </section>
 
           <section>
-            <h2 className="mb-6 text-3xl font-bold">المهارات والخبرات</h2>
+            <h2 className="mb-6 text-3xl font-bold">خبراتنا التقنية</h2>
             <div className="space-y-6">
               {skills.map((skill) => (
                 <div key={skill.name}>
@@ -49,20 +49,20 @@ export default function AboutPage() {
         <aside>
           <Image
             src="https://placehold.co/400x500.png"
-            alt="صورة شخصية في بيئة عمل"
+            alt="فريق يعمل على تقنيات الذكاء الاصطناعي"
             width={400}
             height={500}
             className="mb-8 rounded-lg object-cover shadow-lg"
-            data-ai-hint="person working"
+            data-ai-hint="AI development team"
           />
           <Card>
             <CardHeader>
-              <CardTitle>التعليم والشهادات</CardTitle>
+              <CardTitle>تخصصنا الأكاديمي</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-muted-foreground">
-              <p><strong>بكالوريوس في علوم الحاسب</strong> - جامعة التكنولوجيا، 2020</p>
-              <p><strong>شهادة مطور ويب متقدم</strong> - منصة التطوير، 2021</p>
-              <p><strong>شهادة تصميم تجربة المستخدم</strong> - أكاديمية التصميم، 2022</p>
+              <p><strong>ماجستير في الذكاء الاصطناعي</strong> - جامعة المستقبل، 2022</p>
+              <p><strong>شهادة معتمدة في تطوير نماذج اللغة الكبيرة (LLM)</strong> - 2023</p>
+              <p><strong>شهادة في تصميم تجارب الألعاب المعززة بالذكاء الاصطناعي</strong> - 2024</p>
             </CardContent>
           </Card>
         </aside>
