@@ -13,9 +13,8 @@ import { ThemeToggle } from '@/components/theme-toggle';
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
   { href: '/about', label: 'عني' },
-  { href: '/portfolio', label: 'المشاريع' },
+  { href: '/portfolio', label: 'أعمالي' },
   { href: '/services', label: 'الخدمات' },
-  { href: '/blog', label: 'المدونة' },
   { href: '/contact', label: 'تواصل معي' },
 ];
 
