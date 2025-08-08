@@ -11,6 +11,14 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+
+  const logos = [
+    { component: Icons.logo, name: 'المكعب (الحالي)' },
+    { component: Icons.logo2, name: 'العقل الإلكتروني' },
+    { component: Icons.logo3, name: 'البصمة الذكية' },
+    { component: Icons.logo4, name: 'النواة الرقمية' },
+  ];
+
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
@@ -21,6 +29,18 @@ export default function AboutPage() {
           قصتنا في تسخير قوة الذكاء الاصطناعي لإطلاق حلول إبداعية تفوق التوقعات.
         </p>
       </header>
+
+      <section className="mb-12">
+        <h2 className="mb-8 text-center text-3xl font-bold">خيارات الشعارات المتاحة</h2>
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
+          {logos.map((logo, index) => (
+            <Card key={index} className="flex flex-col items-center justify-center p-6">
+              <logo.component className="h-24 w-24 text-primary" />
+              <p className="mt-4 font-semibold">{logo.name}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
 
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">
