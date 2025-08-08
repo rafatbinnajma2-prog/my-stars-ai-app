@@ -15,6 +15,7 @@ const navLinks = [
   { href: '/about', label: 'عني' },
   { href: '/portfolio', label: 'أعمالي' },
   { href: '/services', label: 'الخدمات' },
+  { href: '/blog', label: 'المدونة' },
   { href: '/contact', label: 'تواصل معي' },
 ];
 
