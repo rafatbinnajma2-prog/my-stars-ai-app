@@ -186,28 +186,12 @@ export const Icons = {
   ),
   logo15: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
-      <g transform="translate(0, -5) scale(0.95)">
-        <g transform="translate(0, -4)">
-          <polygon points="50,23 2,39 50,55" fill="#4285F4" opacity="0.8" />
-        </g>
-        <g transform="translate(4, 0)">
-          <polygon points="50,23 98,39 50,55" fill="#FBC400" opacity="0.8" />
-        </g>
-        <g transform="translate(-4, 4)">
-          <polygon points="2,39 2,71 50,87 50,55" fill="#9333ea" opacity="0.8" />
-        </g>
-        <g transform="translate(4, 4)">
-          <polygon points="98,39 98,71 50,87 50,55" fill="#EA4335" opacity="0.8" />
-        </g>
-        <g transform="translate(-4, 4)">
-          <polygon points="2,71 50,87 50,55" fill="#f97316" opacity="0.8" />
-        </g>
-        <g transform="translate(-4, 4)">
-          <polygon points="2,71 2,39 50,55" fill="#9333ea" opacity="0.8" />
-        </g>
-        <g transform="translate(4, 4)">
-          <polygon points="50,55 98,39 98,71" fill="#EA4335" opacity="0.8" />
-        </g>
+      <g transform="translate(5, 5) scale(0.9)">
+        <polygon points="50,25 93,50 50,75 7,50" fill="#4285F4" fillOpacity="0.7"/>
+        <polygon points="50,25 93,50 93,0 50,25" fill="#FBC400" fillOpacity="0.7" transform="skewY(-30) translate(0, 12.5)" />
+        <polygon points="50,25 7,50 7,0 50,25" fill="#EA4335" fillOpacity="0.7" transform="skewY(30) translate(0, -12.5)" />
+        <polygon points="7,50 50,75 50,100 7,75" fill="#34A853" fillOpacity="0.7" transform="skewY(-30) translate(0, 12.5)" />
+        <polygon points="93,50 50,75 50,100 93,75" fill="#9333ea" fillOpacity="0.7" transform="skewY(30) translate(0, -12.5)" />
       </g>
     </svg>
   ),
