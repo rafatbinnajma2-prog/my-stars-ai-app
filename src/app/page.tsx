@@ -31,7 +31,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col">
-      <section className="w-full bg-secondary/50 dark:bg-secondary/20">
+      <section className="w-full bg-background dark:bg-secondary/20">
         <div className="container mx-auto max-w-7xl px-4 py-24 md:py-32">
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="space-y-6 text-center md:text-right">
@@ -46,7 +46,7 @@ export default function Home() {
               </Button>
             </div>
             <div className="order-first flex justify-center md:order-last">
-              <Icons.logo className="h-60 w-60 text-primary shadow-2xl md:h-[250px] md:w-[250px]" />
+              <Icons.logo15 className="h-60 w-60 text-primary shadow-2xl md:h-[250px] md:w-[250px]" />
             </div>
           </div>
         </div>

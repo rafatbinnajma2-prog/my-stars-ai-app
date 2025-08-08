@@ -12,23 +12,6 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
 
-  const logos = [
-    { component: Icons.logo, name: 'المكعب' },
-    { component: Icons.logo2, name: 'العقل الإلكتروني' },
-    { component: Icons.logo3, name: 'البصمة الذكية' },
-    { component: Icons.logo4, name: 'النواة الرقمية' },
-    { component: Icons.logo5, name: 'النجم الرقمي' },
-    { component: Icons.logo6, name: 'سديم الذكاء' },
-    { component: Icons.logo7, name: 'دارة النجوم' },
-    { component: Icons.logo8, name: 'نجمة البكسل' },
-    { component: Icons.logo9, name: 'المكعب الرقمي' },
-    { component: Icons.logo10, name: 'مكعب البيانات' },
-    { component: Icons.logo11, name: 'المكعب النجمي' },
-    { component: Icons.logo12, name: 'مكعب الطاقة' },
-    { component: Icons.logo13, name: 'الدب الأكبر' },
-    { component: Icons.logo14, name: 'الدب الأصغر' },
-  ];
-
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
@@ -39,18 +22,6 @@ export default function AboutPage() {
           Our story of harnessing the power of AI to launch creative solutions that exceed expectations.
         </p>
       </header>
-
-      <section className="mb-12">
-        <h2 className="mb-8 text-center text-3xl font-bold">Available Logos</h2>
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
-          {logos.map((logo, index) => (
-            <Card key={index} className="flex flex-col items-center justify-center p-6">
-              <logo.component className="h-24 w-24 text-primary" />
-              <p className="mt-4 font-semibold">{logo.name}</p>
-            </Card>
-          ))}
-        </div>
-      </section>
 
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">

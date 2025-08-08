@@ -184,4 +184,16 @@ export const Icons = {
       <circle cx="200" cy="32" r="12" fill="currentColor"/>
     </svg>
   ),
+  logo15: (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
+      <g transform="translate(0, 4) scale(0.96)">
+        <polygon points="50,25 25,37.5 50,50 75,37.5" fill="#00AEEF" opacity="0.7"/>
+        <polygon points="50,50 25,37.5 25,62.5 50,75" fill="#A163A6" opacity="0.7"/>
+        <polygon points="50,50 75,37.5 75,62.5 50,75" fill="#FFD200" opacity="0.7"/>
+        <polygon points="50,75 25,62.5 50,50 75,62.5" fill="#F0652F" opacity="0.7"/>
+        <polygon points="50,50 25,62.5 25,87.5 50,100" fill="#BE1E2D" opacity="0.7" transform="translate(0, -25)" />
+        <polygon points="50,50 75,62.5 75,87.5 50,100" fill="#662D91" opacity="0.7" transform="translate(0, -25)" />
+      </g>
+    </svg>
+  ),
 };
