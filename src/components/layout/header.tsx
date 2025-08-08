@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { Menu } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Icons } from '@/components/icons';
 import { cn } from '@/lib/utils';
 
@@ -59,6 +59,9 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-full max-w-sm p-6">
+              <SheetHeader>
+                <SheetTitle className="sr-only">القائمة</SheetTitle>
+              </SheetHeader>
               <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                 <Icons.logo className="h-6 w-6 text-primary" />
                 <span className="font-headline text-lg font-bold">واحتي الرقمية</span>
