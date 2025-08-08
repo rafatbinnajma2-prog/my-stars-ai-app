@@ -43,7 +43,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <Icons.logo4 className="h-6 w-6 text-primary" />
+          <Icons.logo3 className="h-6 w-6 text-primary" />
           <span className="font-headline text-lg font-bold">Stars AI</span>
         </Link>
 
@@ -66,7 +66,7 @@ export function Header() {
                   <SheetTitle className="sr-only">Menu</SheetTitle>
                 </SheetHeader>
                 <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                  <Icons.logo4 className="h-6 w-6 text-primary" />
+                  <Icons.logo3 className="h-6 w-6 text-primary" />
                   <span className="font-headline text-lg font-bold">Stars AI</span>
                 </Link>
                 <nav className="flex flex-col gap-6">

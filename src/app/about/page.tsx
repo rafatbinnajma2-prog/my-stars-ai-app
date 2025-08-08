@@ -48,24 +48,6 @@ export default function AboutPage() {
         </div>
 
         <aside>
-        <div className="grid grid-cols-2 gap-4 mb-8">
-            <div className="flex flex-col items-center gap-2">
-                <Icons.logo className="h-24 w-24 text-primary" />
-                <p className="text-sm text-muted-foreground">Original</p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-                <Icons.logo2 className="h-24 w-24 text-primary" />
-                <p className="text-sm text-muted-foreground">Electronic Mind</p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-                <Icons.logo3 className="h-24 w-24 text-primary" />
-                <p className="text-sm text-muted-foreground">Digital Core</p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-                <Icons.logo4 className="h-24 w-24 text-primary" />
-                <p className="text-sm text-muted-foreground">Smart Fingerprint</p>
-            </div>
-        </div>
           <Card>
             <CardHeader>
               <CardTitle>Our Academic Specialization</CardTitle>

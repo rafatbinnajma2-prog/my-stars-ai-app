@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="border-t bg-secondary/30">
       <div className="container mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-8 sm:flex-row">
         <div className="flex items-center gap-2">
-           <Icons.logo4 className="h-6 w-6 text-primary" />
+           <Icons.logo3 className="h-6 w-6 text-primary" />
           <p className="font-headline text-lg font-bold">Stars AI</p>
         </div>
         <p className="text-sm text-muted-foreground">
