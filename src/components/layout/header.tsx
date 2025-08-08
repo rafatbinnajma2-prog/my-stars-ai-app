@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Icons } from '@/components/icons';
 import { cn } from '@/lib/utils';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
@@ -50,27 +51,30 @@ export function Header() {
           {renderNavLinks()}
         </nav>
 
-        <div className="md:hidden">
-          <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">فتح القائمة</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-full max-w-sm p-6">
-              <SheetHeader>
-                <SheetTitle className="sr-only">القائمة</SheetTitle>
-              </SheetHeader>
-              <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                <Icons.logo className="h-6 w-6 text-primary" />
-                <span className="font-headline text-lg font-bold">واحتي الرقمية</span>
-              </Link>
-              <nav className="flex flex-col gap-6">
-                {renderNavLinks(true)}
-              </nav>
-            </SheetContent>
-          </Sheet>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <div className="md:hidden">
+            <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">فتح القائمة</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-full max-w-sm p-6">
+                <SheetHeader>
+                  <SheetTitle className="sr-only">القائمة</SheetTitle>
+                </SheetHeader>
+                <Link href="/" className="mb-8 flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
+                  <Icons.logo className="h-6 w-6 text-primary" />
+                  <span className="font-headline text-lg font-bold">واحتي الرقمية</span>
+                </Link>
+                <nav className="flex flex-col gap-6">
+                  {renderNavLinks(true)}
+                </nav>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </div>
     </header>

@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { cn } from '@/lib/utils';
+import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
   title: 'واحتي الرقمية | مطور ومصمم مواقع',
@@ -30,14 +31,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={cn(literata.variable, ptSans.variable)}>
+    <html lang="ar" dir="rtl" className={cn(literata.variable, ptSans.variable)} suppressHydrationWarning>
       <body className={cn("font-body bg-background text-foreground antialiased min-h-screen flex flex-col")}>
-        <Header />
-        <main className="flex-grow">
-            {children}
-        </main>
-        <Footer />
-        <Toaster />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <Header />
+          <main className="flex-grow">
+              {children}
+          </main>
+          <Footer />
+          <Toaster />
+        </ThemeProvider>
       </body>
     </html>
   );
