@@ -171,4 +171,17 @@ export const Icons = {
       <circle cx="168" cy="168" r="12" fill="currentColor"/>
     </svg>
   ),
+  logo14: (props: SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
+      <rect width="256" height="256" fill="none"/>
+      <path d="M112,64,80,88l-24,40,40,24,48-32,32-56-24-32Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <circle cx="112" cy="64" r="12" fill="currentColor"/>
+      <circle cx="80" cy="88" r="12" fill="currentColor"/>
+      <circle cx="56" cy="128" r="12" fill="currentColor"/>
+      <circle cx="96" cy="152" r="12" fill="currentColor"/>
+      <circle cx="144" cy="120" r="12" fill="currentColor"/>
+      <circle cx="176" cy="64" r="12" fill="currentColor"/>
+      <circle cx="200" cy="32" r="12" fill="currentColor"/>
+    </svg>
+  ),
 };
