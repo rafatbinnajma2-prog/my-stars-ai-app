@@ -186,10 +186,16 @@ export const Icons = {
   ),
   logo15: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
-      <polygon points="50,25 25,37.5 50,50 75,37.5" fill="#8A2BE2" />
-      <polygon points="50,50 25,37.5 25,62.5 50,75" fill="#9932CC" />
-      <polygon points="50,50 75,37.5 75,62.5 50,75" fill="#BA55D3" />
-      <polygon points="50,75 25,62.5 50,50 75,62.5" fill="#4B0082" />
+      <g transform="translate(0, -5)">
+        <polygon points="50,23 2,39 2,71 50,87 98,71 98,39" fill="none" />
+        <polygon points="50,23 2,39 50,55" fill="#4285F4" opacity="0.8" />
+        <polygon points="50,23 98,39 50,55" fill="#FBC400" opacity="0.8" />
+        <polygon points="2,39 2,71 50,87 50,55" fill="#9333ea" opacity="0.8" />
+        <polygon points="98,39 98,71 50,87 50,55" fill="#EA4335" opacity="0.8" />
+        <polygon points="2,71 50,87 50,55" fill="#f97316" opacity="0.8" />
+        <polygon points="2,71 2,39 50,55" fill="#9333ea" opacity="0.8" />
+        <polygon points="50,55 98,39 98,71" fill="#EA4335" opacity="0.8" />
+      </g>
     </svg>
   ),
 };
