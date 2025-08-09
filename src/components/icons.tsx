@@ -3,10 +3,10 @@ import type { SVGProps } from 'react';
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
-        <rect width="256" height="256" fill="none"/>
-        <path d="M88,134.4,40,160l88,48,88-48-48-25.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <path d="M128,208V124a12,12,0,0,0-6-10.4L40,64,128,16l88,48-82,47.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-        <polygon points="128 124 216 72 128 16 40 64 128 124" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <rect width="256" height="256" fill="none"/>
+      <path d="M178.4,48H77.6a8,8,0,0,0-6.9,4L22.8,128l47.9,76a8,8,0,0,0,6.9,4h100.8a8,8,0,0,0,6.9-4L233.2,128l-47.9-76a8,8,0,0,0-6.9-4Z" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <path d="M128,176V80L76,48" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+      <line x1="180" y1="48" x2="128" y2="80" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
     </svg>
   ),
   logo2: (props: SVGProps<SVGSVGElement>) => (
@@ -185,14 +185,11 @@ export const Icons = {
     </svg>
   ),
   logo15: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
-      <g transform="translate(5, 5) scale(0.9)">
-        <polygon points="50,25 93,50 50,75 7,50" fill="#4285F4" fillOpacity="0.7"/>
-        <polygon points="50,25 93,50 93,0 50,25" fill="#FBC400" fillOpacity="0.7" transform="skewY(-30) translate(0, 12.5)" />
-        <polygon points="50,25 7,50 7,0 50,25" fill="#EA4335" fillOpacity="0.7" transform="skewY(30) translate(0, -12.5)" />
-        <polygon points="7,50 50,75 50,100 7,75" fill="#34A853" fillOpacity="0.7" transform="skewY(-30) translate(0, 12.5)" />
-        <polygon points="93,50 50,75 50,100 93,75" fill="#9333ea" fillOpacity="0.7" transform="skewY(30) translate(0, -12.5)" />
-      </g>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
+        <rect width="256" height="256" fill="none"/>
+        <path d="M88,134.4,40,160l88,48,88-48-48-25.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <path d="M128,208V124a12,12,0,0,0-6-10.4L40,64,128,16l88,48-82,47.6" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+        <polygon points="128 124 216 72 128 16 40 64 128 124" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
     </svg>
   ),
 };
