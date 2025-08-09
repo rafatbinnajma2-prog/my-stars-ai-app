@@ -2,28 +2,10 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" {...props}>
-      <defs>
-        <linearGradient id="gradTop" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#1ea7ff"/>
-          <stop offset="100%" stop-color="#23b8ff"/>
-        </linearGradient>
-        <linearGradient id="gradSide" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#cfefff" stop-opacity="0.9"/>
-          <stop offset="100%" stop-color="#9fdcff" stop-opacity="0.6"/>
-        </linearGradient>
-        <linearGradient id="gradBottom" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#bfe7ff" stop-opacity="0.9"/>
-          <stop offset="100%" stop-color="#9fdcff" stop-opacity="0.8"/>
-        </linearGradient>
-      </defs>
-      <ellipse cx="250" cy="430" rx="120" ry="30" fill="rgba(0,0,0,0.25)" />
-      <polygon points="150,200 250,140 250,280 150,340" fill="url(#gradSide)" opacity="0.5"/>
-      <polygon points="350,200 250,140 250,280 350,340" fill="url(#gradSide)" opacity="0.5"/>
-      <polygon points="150,200 250,140 350,200 250,260" fill="url(#gradTop)"/>
-      <polygon points="150,200 250,260 250,400 150,340" fill="url(#gradSide)"/>
-      <polygon points="350,200 250,260 250,400 350,340" fill="url(#gradSide)"/>
-      <polygon points="150,340 250,400 350,340 250,280" fill="url(#gradBottom)"/>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" {...props}>
+      <polygon points="100,20 150,50 100,80 50,50" fill="#0096FF" />
+      <polygon points="50,50 100,80 100,130 50,100" fill="#0096FF" fill-opacity="0.5" />
+      <polygon points="100,80 150,50 150,100 100,130" fill="#0096FF" fill-opacity="0.5" />
     </svg>
   ),
   'logo-1': (props: SVGProps<SVGSVGElement>) => (
