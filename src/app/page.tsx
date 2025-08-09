@@ -33,7 +33,7 @@ export default function Home() {
     <div className="flex flex-col">
       <section className="w-full bg-background dark:bg-transparent">
         <div className="container mx-auto max-w-7xl px-4 py-24 md:py-32">
-          <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+          <div className="grid grid-cols-1 items-center gap-12">
             <div className="space-y-6 text-center md:text-right">
               <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
                 نصمم المستقبل الرقمي بالذكاء الاصطناعي
@@ -44,9 +44,6 @@ export default function Home() {
               <Button asChild size="lg" className="mt-4">
                 <Link href="/contact">ابدأ مشروعك معنا</Link>
               </Button>
-            </div>
-            <div className="order-first flex justify-center md:order-last">
-              <Icons.logo className="h-60 w-60 text-primary shadow-2xl md:h-[250px] md:w-[250px]" />
             </div>
           </div>
         </div>
