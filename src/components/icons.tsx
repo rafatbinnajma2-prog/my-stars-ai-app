@@ -3,21 +3,17 @@ import type { SVGProps } from 'react';
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" {...props}>
-      <defs>
-        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-          <feDropShadow dx="0" dy="5" stdDeviation="5" floodColor="rgba(0,0,0,0.1)" />
-        </filter>
-      </defs>
-      <g filter="url(#shadow)">
-        <path d="M50 2.5 L93.3 26.25 V 73.75 L50 97.5 L6.7 73.75 V 26.25 Z" fill="hsl(var(--primary))" stroke="hsl(var(--border))" strokeWidth="1"/>
-        <path d="M50 2.5 L93.3 26.25 L50 50 Z" fill="hsl(var(--primary))" opacity="0.7"/>
-        <path d="M50 97.5 L93.3 73.75 L50 50 Z" fill="hsl(var(--primary))" opacity="0.9"/>
-        <path d="M50 97.5 L6.7 73.75 L50 50 Z" fill="hsl(var(--primary))" opacity="0.8"/>
-        <path d="M50 2.5 L6.7 26.25 L50 50 Z" fill="hsl(var(--primary))" opacity="0.6"/>
-        <path d="M28.35 37.5 L50 50 L28.35 62.5 L6.7 50 Z" fill="hsl(var(--secondary))" />
-        <path d="M50 50 L71.65 37.5 L93.3 50 L71.65 62.5 Z" fill="hsl(var(--secondary))" opacity="0.8"/>
-        <path d="M50 75 L71.65 62.5 L50 50 L28.35 62.5 Z" fill="hsl(var(--accent))" />
-      </g>
-    </svg>
+    <g fillRule="evenodd">
+        <path fill="#0272E2" d="M49.999 99.167L1.833 75V25L49.999.833 98.167 25v50z"/>
+        <path fill="#0052A3" d="M49.999 87.5L8.333 66.667V33.333L49.999 12.5l41.667 20.833v33.334z"/>
+        <path fill="#0080FF" d="M49.999 50l-41.666-20.833 41.666-20.834 41.667 20.834z"/>
+        <path fill="#0073E5" d="M49.999 50l-41.666 20.833L49.999 91.667 91.667 70.833z"/>
+        <path fill="#0066CC" d="M49.999 50V.833L8.333 25v41.667zm0 0v90.833l41.667-20.833V29.167z"/>
+        <path fill="#004C99" d="M49.999 50l-33.332-16.667v33.334L49.999 83.333l33.334-16.666V33.333z"/>
+        <path fill="#0080FF" d="M49.999 50l-33.332-16.667L49.999 16.667 83.333 33.333z"/>
+        <path fill="#0066CC" d="M49.999 50l33.334 16.667L49.999 83.333 16.667 66.667z"/>
+        <path fill="#0073E5" d="M49.999 50V16.667L16.667 33.333v33.334zm0 0v66.667l33.334-16.667V33.333z"/>
+    </g>
+</svg>
   ),
 };
