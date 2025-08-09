@@ -12,6 +12,16 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
 
+  const logos = [
+    { name: 'logoOption1', component: Icons.logoOption1 },
+    { name: 'logoOption2', component: Icons.logoOption2 },
+    { name: 'logoOption3', component: Icons.logoOption3 },
+    { name: 'logoOption4', component: Icons.logoOption4 },
+    { name: 'logoOption5', component: Icons.logoOption5 },
+    { name: 'logoOption6', component: Icons.logoOption6 },
+    { name: 'logoOption7', component: Icons.logoOption7 },
+  ];
+
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
@@ -61,6 +71,18 @@ export default function AboutPage() {
           </Card>
         </aside>
       </div>
+      
+      <section className="mt-16">
+        <h2 className="mb-8 text-center text-3xl font-bold">اختر شعارك المفضل</h2>
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-4">
+          {logos.map((logo, index) => (
+            <Card key={logo.name} className="flex flex-col items-center justify-center p-6 transition-shadow hover:shadow-lg">
+              <logo.component className="h-24 w-24 text-primary" />
+              <p className="mt-4 text-sm font-medium text-muted-foreground">شعار {index + 1}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
