@@ -14,10 +14,6 @@ export const Icons = {
       <polygon points="500,170 700,280 700,500 500,390" fill="#ffb61a" opacity="0.10"/>
       <polygon points="300,500 500,390 500,690 300,800" fill="#000000" opacity="0.06"/>
       <polygon points="500,390 700,500 700,800 500,690" fill="#000000" opacity="0.04"/>
-      <g fill="#ffffff">
-        <rect x="480" y="440" width="40" height="120" rx="4" />
-        <rect x="420" y="470" width="160" height="40" rx="4" />
-      </g>
       <g stroke="#000000" strokeOpacity="0.03" fill="none" strokeWidth="1">
         <polygon points="500,170 700,280 500,390 300,280"/>
         <polygon points="300,280 180,220 180,420 300,500"/>
