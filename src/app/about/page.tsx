@@ -11,6 +11,17 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const logos = [
+    { component: Icons['logo-1'], name: 'Logo 1' },
+    { component: Icons['logo-2'], name: 'Logo 2' },
+    { component: Icons['logo-3'], name: 'Logo 3' },
+    { component: Icons['logo-4'], name: 'Logo 4' },
+    { component: Icons['logo-5'], name: 'Logo 5' },
+    { component: Icons['logo-6'], name: 'Logo 6' },
+    { component: Icons['logo-7'], name: 'Logo 7' },
+    { component: Icons['logo-8'], name: 'Logo 8' },
+  ];
+
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
@@ -21,6 +32,18 @@ export default function AboutPage() {
           Our story of harnessing the power of AI to launch creative solutions that exceed expectations.
         </p>
       </header>
+
+      <section className="mb-16">
+        <h2 className="mb-8 text-center text-3xl font-bold">اختر شعارك المفضل</h2>
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
+          {logos.map((logo, index) => (
+            <Card key={index} className="flex flex-col items-center justify-center p-6">
+              <logo.component className="h-24 w-24 text-primary" />
+              <p className="mt-4 font-semibold">{logo.name}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
 
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">
