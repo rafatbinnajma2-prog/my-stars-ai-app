@@ -9,6 +9,7 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/co
 import { Icons } from '@/components/icons';
 import { cn } from '@/lib/utils';
 import { ThemeToggle } from '@/components/theme-toggle';
+import { useTheme } from 'next-themes';
 
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
@@ -22,6 +23,14 @@ const navLinks = [
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { setTheme } = useTheme();
+
+  const handleLogoClick = () => {
+    setTheme('light');
+    setTimeout(() => {
+      setTheme('dark');
+    }, 3000);
+  };
 
   const renderNavLinks = (isMobile = false) =>
     navLinks.map((link) => (
@@ -42,10 +51,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between">
-        <Link href="/" className="flex items-center gap-2">
+        <div className="flex items-center gap-2" onClick={handleLogoClick} style={{ cursor: 'pointer' }}>
           <Icons.logo className="h-8 w-8 text-primary" />
           <span className="font-headline text-lg font-bold">Stars AI</span>
-        </Link>
+        </div>
 
         <nav className="hidden items-center gap-6 md:flex">
           {renderNavLinks()}
