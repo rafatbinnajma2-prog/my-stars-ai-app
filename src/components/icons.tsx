@@ -2,21 +2,32 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 98" {...props}>
-      <g>
-        {/* Top Face - Slightly up */}
-        <path fill="#f3732a" fillOpacity="0.7" d="M54 0 L28 15 L54 30 L80 15 L54 0Z"/>
-        {/* Left Face - Slightly left */}
-        <path fill="#6c4ce3" fillOpacity="0.7" d="M26 17 L0 32 L26 47 L52 32 L26 17Z"/>
-        {/* Right Face - Slightly right */}
-        <path fill="#fcdb1f" fillOpacity="0.7" d="M56 32 L82 47 L108 32 L82 17 L56 32Z"/>
-        {/* Bottom Left Face - Slightly left and down */}
-        <path fill="#28256a" fillOpacity="0.7" d="M26 51 L0 66 L26 81 L52 66 L26 51Z"/>
-        {/* Bottom Right Face - Slightly right and down */}
-        <path fill="#da1e3c" fillOpacity="0.7" d="M56 66 L82 81 L108 66 L82 51 L56 66Z"/>
-        {/* Bottom Face - Slightly down */}
-        <path fill="#46a3d9" fillOpacity="0.7" d="M54 68 L28 83 L54 98 L80 83 L54 68Z"/>
-      </g>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 103" {...props}>
+  <g>
+    {/* Top face */}
+    <path fill="#FBB03B" d="M57.5,3.5 L32.5,18.5 L57.5,33.5 L82.5,18.5 L57.5,3.5 Z" />
+    <path fill="#F7931E" d="M57.5,33.5 L82.5,18.5 L57.5,3.5 L57.5,33.5 Z" />
+
+    {/* Left face */}
+    <path fill="#28256A" d="M30,21 L5,36 L30,51 L55,36 L30,21 Z" />
+    <path fill="#0071BC" d="M30,51 L5,36 L30,21 L30,51 Z" />
+
+    {/* Right face */}
+    <path fill="#DA1E3C" d="M59,36 L84,51 L109,36 L84,21 L59,36 Z" />
+    <path fill="#F15A24" d="M59,36 L84,21 L84,51 L59,36 Z" />
+    
+    {/* Bottom-left face */}
+    <path fill="#6C4CE3" d="M30,54 L5,69 L30,84 L55,69 L30,54 Z" />
+    <path fill="#28256A" d="M30,54 L55,69 L30,84 L30,54 Z" />
+
+    {/* Bottom-right face */}
+    <path fill="#F15A24" d="M59,69 L84,84 L109,69 L84,54 L59,69 Z" />
+    <path fill="#DA1E3C" d="M59,69 L84,54 L109,69 L59,69 Z" />
+
+    {/* Bottom face */}
+    <path fill="#46A3D9" d="M57.5,71.5 L32.5,86.5 L57.5,101.5 L82.5,86.5 L57.5,71.5 Z" />
+    <path fill="#0071BC" d="M57.5,71.5 L82.5,86.5 L57.5,101.5 L57.5,71.5 Z" />
+  </g>
+</svg>
   ),
 };
