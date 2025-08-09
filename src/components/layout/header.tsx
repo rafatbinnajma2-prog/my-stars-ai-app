@@ -23,14 +23,21 @@ const navLinks = [
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isShaking, setIsShaking] = useState(false);
   const { setTheme } = useTheme();
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault(); 
     setTheme('light');
+    setIsShaking(true);
+
     setTimeout(() => {
       setTheme('dark');
     }, 3000);
+
+    setTimeout(() => {
+      setIsShaking(false);
+    }, 500);
   };
 
   const renderNavLinks = (isMobile = false) =>
@@ -53,7 +60,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2" onClick={handleLogoClick} style={{ cursor: 'pointer' }}>
-          <Icons.logo className="h-8 w-8 text-primary" />
+          <Icons.logo className={cn("h-8 w-8 text-primary", isShaking && 'shake')} />
           <span className="font-headline text-lg font-bold">Stars AI</span>
         </Link>
 
