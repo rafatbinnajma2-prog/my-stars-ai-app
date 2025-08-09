@@ -20,6 +20,7 @@ export default function AboutPage() {
     { name: 'logoOption5', component: Icons.logoOption5 },
     { name: 'logoOption6', component: Icons.logoOption6 },
     { name: 'logoOption7', component: Icons.logoOption7 },
+    { name: 'logoOption8', component: Icons.logoOption8 },
   ];
 
   return (
