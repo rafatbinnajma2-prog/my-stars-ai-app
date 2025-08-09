@@ -19,10 +19,10 @@ export default function BlogPage() {
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-12 text-center">
-        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl animate-fade-in-down">
           المدونة
         </h1>
-        <p className="mt-4 text-lg text-muted-foreground">
+        <p className="mt-4 text-lg text-muted-foreground animate-fade-in-down [animation-delay:200ms]">
           مقالات وأفكار حول أحدث اتجاهات التكنولوجيا، التصميم، والبرمجة.
         </p>
       </header>
@@ -30,8 +30,8 @@ export default function BlogPage() {
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-4">
         <main className="lg:col-span-3">
           <div className="space-y-12">
-            {blogPosts.map(post => (
-              <Card key={post.slug} className="group flex flex-col overflow-hidden md:flex-row">
+            {blogPosts.map((post, index) => (
+              <Card key={post.slug} className="group flex flex-col overflow-hidden md:flex-row animate-fade-in-up" style={{ animationDelay: `${index * 200}ms` }}>
                 <div className="relative h-64 w-full md:w-1/3">
                   <Image
                     src={post.image}
@@ -67,7 +67,7 @@ export default function BlogPage() {
           </div>
         </main>
         
-        <aside className="space-y-8">
+        <aside className="space-y-8 animate-fade-in-up">
           <Card>
             <CardHeader><CardTitle>النشرة البريدية</CardTitle></CardHeader>
             <CardContent className="space-y-4">

@@ -44,16 +44,16 @@ export default function ContactPage() {
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-12 text-center">
-        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl animate-fade-in-down">
           لنبدأ مشروعك القادم
         </h1>
-        <p className="mt-4 text-lg text-muted-foreground">
+        <p className="mt-4 text-lg text-muted-foreground animate-fade-in-down [animation-delay:200ms]">
           هل لديك فكرة مبتكرة؟ نحن هنا لتحويلها إلى واقع باستخدام قوة الذكاء الاصطناعي.
         </p>
       </header>
 
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
-        <Card>
+        <Card className="animate-fade-in-up">
           <CardHeader>
             <CardTitle>أرسل استفسارك</CardTitle>
           </CardHeader>
@@ -108,7 +108,7 @@ export default function ContactPage() {
           </CardContent>
         </Card>
 
-        <div className="space-y-8">
+        <div className="space-y-8 animate-fade-in-up [animation-delay:200ms]">
           <Card>
             <CardHeader>
               <CardTitle>معلومات الاتصال</CardTitle>

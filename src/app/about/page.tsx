@@ -25,19 +25,19 @@ export default function AboutPage() {
   return (
     <div className="container mx-auto max-w-7xl px-4 py-16">
       <header className="mb-16 text-center">
-        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl animate-fade-in-down">
           Pioneering the Digital Future with Artificial Intelligence
         </h1>
-        <p className="mt-4 text-lg text-muted-foreground">
+        <p className="mt-4 text-lg text-muted-foreground animate-fade-in-down [animation-delay:200ms]">
           Our story of harnessing the power of AI to launch creative solutions that exceed expectations.
         </p>
       </header>
 
       <section className="mb-16">
-        <h2 className="mb-8 text-center text-3xl font-bold">اختر شعارك المفضل</h2>
+        <h2 className="mb-8 text-center text-3xl font-bold animate-fade-in-down">اختر شعارك المفضل</h2>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
           {logos.map((logo, index) => (
-            <Card key={index} className="flex flex-col items-center justify-center p-6">
+            <Card key={index} className="flex flex-col items-center justify-center p-6 animate-fade-in-up" style={{ animationDelay: `${index * 100}ms` }}>
               <logo.component className="h-24 w-24 text-primary" />
               <p className="mt-4 font-semibold">{logo.name}</p>
             </Card>
@@ -48,15 +48,15 @@ export default function AboutPage() {
       <div className="grid grid-cols-1 gap-16 md:grid-cols-3">
         <div className="md:col-span-2">
           <section className="mb-12">
-            <h2 className="mb-4 text-3xl font-bold">Our Vision</h2>
-            <p className="leading-relaxed text-muted-foreground">
+            <h2 className="mb-4 text-3xl font-bold animate-fade-in">Our Vision</h2>
+            <p className="leading-relaxed text-muted-foreground animate-fade-in [animation-delay:200ms]">
               "Stars AI" was founded on a deep belief that artificial intelligence is the main driver of the next digital revolution. We don't just build websites or games; we design smart, integrated experiences that learn and evolve. We use the most powerful and modern AI engines to provide innovative solutions in web design, game development, and building e-commerce stores that offer a unique and personalized shopping experience. Our goal is to turn our clients' ideas into an advanced digital reality that redefines industry standards.
             </p>
           </section>
 
           <section>
-            <h2 className="mb-6 text-3xl font-bold">Our Technical Expertise</h2>
-            <div className="space-y-6">
+            <h2 className="mb-6 text-3xl font-bold animate-fade-in">Our Technical Expertise</h2>
+            <div className="space-y-6 animate-fade-in [animation-delay:200ms]">
               {skills.map((skill) => (
                 <div key={skill.name}>
                   <div className="mb-2 flex justify-between">
@@ -71,7 +71,7 @@ export default function AboutPage() {
         </div>
 
         <aside>
-          <Card>
+          <Card className="animate-fade-in-up">
             <CardHeader>
               <CardTitle>Our Academic Specialization</CardTitle>
             </CardHeader>
