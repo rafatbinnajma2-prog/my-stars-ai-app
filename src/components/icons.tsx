@@ -3,24 +3,58 @@ import type { SVGProps } from 'react';
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" {...props}>
-      <ellipse cx="500" cy="820" rx="220" ry="50" fill="#bfbfbf" opacity="0.28"/>
-      <polygon id="top" points="500,170 700,280 500,390 300,280" fill="#83d3df" />
-      <polygon id="right-flap" points="700,280 820,220 820,420 700,500" fill="#f4d028" opacity="0.98" />
-      <polygon id="left-flap" points="300,280 180,220 180,420 300,500" fill="#2f44b0" opacity="0.98" />
-      <polygon id="left-face" points="300,500 500,390 500,690 300,800" fill="#6f3f9a" opacity="0.95" />
-      <polygon id="right-face" points="500,390 700,500 700,800 500,690" fill="#d93a3a" opacity="0.95" />
-      <polygon id="bottom" points="350,820 500,740 650,820 500,900" fill="#f48a4b" />
-      <polygon points="500,170 700,280 500,390 300,280" fill="#0b6f9a" opacity="0.10"/>
-      <polygon points="500,170 700,280 700,500 500,390" fill="#ffb61a" opacity="0.10"/>
-      <polygon points="300,500 500,390 500,690 300,800" fill="#000000" opacity="0.06"/>
-      <polygon points="500,390 700,500 700,800 500,690" fill="#000000" opacity="0.04"/>
-      <g stroke="#000000" strokeOpacity="0.03" fill="none" strokeWidth="1">
-        <polygon points="500,170 700,280 500,390 300,280"/>
-        <polygon points="300,280 180,220 180,420 300,500"/>
-        <polygon points="700,280 820,220 820,420 700,500"/>
-        <polygon points="300,500 500,390 500,690 300,800"/>
-        <polygon points="500,390 700,500 700,800 500,690"/>
-        <polygon points="350,820 500,740 650,820 500,900"/>
+      <defs>
+        <linearGradient id="gradTop" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#1ea7ff"/>
+          <stop offset="1" stopColor="#23b8ff"/>
+        </linearGradient>
+        <linearGradient id="gradFace" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#cfefff" stopOpacity="0.9"/>
+          <stop offset="0.6" stopColor="#c5e9ff" stopOpacity="0.65"/>
+          <stop offset="1" stopColor="#b1e0ff" stopOpacity="0.45"/>
+        </linearGradient>
+        <linearGradient id="gradBack" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#eaf6ff" stopOpacity="0.7"/>
+          <stop offset="1" stopColor="#e0f2ff" stopOpacity="0.35"/>
+        </linearGradient>
+        <linearGradient id="gradBottom" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0" stopColor="#bfe7ff" stopOpacity="0.95"/>
+          <stop offset="1" stopColor="#9fdcff" stopOpacity="0.9"/>
+        </linearGradient>
+        <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blur"/>
+          <feOffset in="blur" dx="0" dy="20" result="offset"/>
+          <feMerge>
+            <feMergeNode in="offset"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+      <ellipse cx="500" cy="830" rx="180" ry="36" fill="#cfcfcf" opacity="0.25"/>
+      <polygon points="720,120 880,220 880,560 720,460" fill="url(#gradBack)" opacity="0.55"/>
+      <polygon points="120,120 260,220 260,560 120,460" fill="url(#gradBack)" opacity="0.55"/>
+      <polygon id="top" points="200,220 500,80 800,220 500,360"
+               fill="url(#gradTop)" stroke="#1aa0f0" strokeOpacity="0.12" strokeWidth="1"/>
+      <g id="gap" fill="#ffffff">
+        <polygon points="480,360 520,360 540,560 500,590 460,560" />
+        <polygon points="350,280 500,170 650,280 620,300 500,230 380,300" />
+      </g>
+      <polygon id="left-face" points="200,360 380,260 380,660 200,760"
+               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.5" strokeWidth="2" />
+      <polygon id="right-face" points="620,260 800,360 800,760 620,660"
+               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.5" strokeWidth="2" />
+      <polygon id="front-column" points="460,560 540,560 580,700 420,700"
+               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.45" strokeWidth="1"/>
+      <polygon id="bottom" points="300,820 500,720 700,820 500,920"
+               fill="url(#gradBottom)" opacity="0.95" />
+      <polygon points="200,360 380,260 500,360 320,460" fill="#bfefff" opacity="0.08"/>
+      <polygon points="500,360 620,260 800,360 680,460" fill="#bfefff" opacity="0.08"/>
+      <polygon points="380,660 500,560 620,660 500,760" fill="#bfefff" opacity="0.06"/>
+      <g stroke="#ffffff" strokeOpacity="0.9" strokeWidth="1">
+        <polyline points="200,220 500,80 800,220"/>
+        <polyline points="200,360 380,260 500,360"/>
+        <polyline points="500,360 620,260 800,360"/>
+        <polyline points="200,760 380,660 500,760 620,660 800,760"/>
       </g>
     </svg>
   ),
