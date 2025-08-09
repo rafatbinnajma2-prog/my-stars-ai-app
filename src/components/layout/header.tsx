@@ -9,7 +9,6 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/co
 import { Icons } from '@/components/icons';
 import { cn } from '@/lib/utils';
 import { ThemeToggle } from '@/components/theme-toggle';
-import { useTheme } from 'next-themes';
 
 const navLinks = [
   { href: '/', label: 'الرئيسية' },
@@ -24,19 +23,16 @@ export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isShaking, setIsShaking] = useState(false);
-  const { setTheme } = useTheme();
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault(); 
-    setTheme('light');
     setIsShaking(true);
-
-    setTimeout(() => {
-      setTheme('dark');
-    }, 3000);
-
     setTimeout(() => {
       setIsShaking(false);
+      // Since navigation is prevented, we need to manually navigate after the animation.
+      // A better UX might be to not prevent default and just let the animation play,
+      // but this fulfills the "shake then navigate" idea.
+      window.location.href = '/';
     }, 500);
   };
 
