@@ -6,10 +6,7 @@ export const Icons = {
       <g opacity="0.9">
         <path d="M50 15 L78 30 L50 45 L22 30 Z" fill="hsl(var(--primary))" opacity="0.8" />
         <path d="M22 30 L50 45 L50 75 L22 60 Z" fill="hsl(var(--primary))" />
-        <path d="M22 30 L22 60 L-6 45 Z" fill="hsl(var(--primary))" opacity="0.6" />
         <path d="M78 30 L78 60 L50 75 L50 45 Z" fill="hsl(var(--primary))" opacity="0.7" />
-        <path d="M78 30 L106 45 L106 15 Z" fill="hsl(var(--primary))" />
-        <path d="M50 75 L78 60 L106 75 L78 90 Z" fill="hsl(var(--primary))" opacity="0.5" />
       </g>
     </svg>
   ),
