@@ -11,16 +11,16 @@ export function Footer() {
           <p className="font-headline text-lg font-bold">Stars AI</p>
         </div>
         <p className="text-center text-sm text-muted-foreground sm:text-left">
-          © {new Date().getFullYear()} Stars AI. All Rights Reserved.
+          © {new Date().getFullYear()} Stars AI. جميع الحقوق محفوظة.
         </p>
         <div className="flex items-center gap-4">
-          <Link href="#" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+          <Link href="#" aria-label="تويتر" target="_blank" rel="noopener noreferrer">
             <Twitter className="h-5 w-5 text-muted-foreground transition-colors hover:text-primary" />
           </Link>
-          <Link href="#" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+          <Link href="#" aria-label="جيت هاب" target="_blank" rel="noopener noreferrer">
             <Github className="h-5 w-5 text-muted-foreground transition-colors hover:text-primary" />
           </Link>
-          <Link href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+          <Link href="#" aria-label="لينكد إن" target="_blank" rel="noopener noreferrer">
             <Linkedin className="h-5 w-5 text-muted-foreground transition-colors hover:text-primary" />
           </Link>
         </div>
