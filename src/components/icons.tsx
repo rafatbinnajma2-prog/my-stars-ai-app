@@ -2,60 +2,28 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" {...props}>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" {...props}>
       <defs>
-        <linearGradient id="gradTop" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stopColor="#1ea7ff"/>
-          <stop offset="1" stopColor="#23b8ff"/>
+        <linearGradient id="gradTop" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#1ea7ff"/>
+          <stop offset="100%" stop-color="#23b8ff"/>
         </linearGradient>
-        <linearGradient id="gradFace" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#cfefff" stopOpacity="0.9"/>
-          <stop offset="0.6" stopColor="#c5e9ff" stopOpacity="0.65"/>
-          <stop offset="1" stopColor="#b1e0ff" stopOpacity="0.45"/>
+        <linearGradient id="gradSide" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#cfefff" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#9fdcff" stop-opacity="0.6"/>
         </linearGradient>
-        <linearGradient id="gradBack" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stopColor="#eaf6ff" stopOpacity="0.7"/>
-          <stop offset="1" stopColor="#e0f2ff" stopOpacity="0.35"/>
+        <linearGradient id="gradBottom" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#bfe7ff" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#9fdcff" stop-opacity="0.8"/>
         </linearGradient>
-        <linearGradient id="gradBottom" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stopColor="#bfe7ff" stopOpacity="0.95"/>
-          <stop offset="1" stopColor="#9fdcff" stopOpacity="0.9"/>
-        </linearGradient>
-        <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blur"/>
-          <feOffset in="blur" dx="0" dy="20" result="offset"/>
-          <feMerge>
-            <feMergeNode in="offset"/>
-            <feMergeNode in="SourceGraphic"/>
-          </feMerge>
-        </filter>
       </defs>
-      <ellipse cx="500" cy="830" rx="180" ry="36" fill="#cfcfcf" opacity="0.25"/>
-      <polygon points="720,120 880,220 880,560 720,460" fill="url(#gradBack)" opacity="0.55"/>
-      <polygon points="120,120 260,220 260,560 120,460" fill="url(#gradBack)" opacity="0.55"/>
-      <polygon id="top" points="200,220 500,80 800,220 500,360"
-               fill="url(#gradTop)" stroke="#1aa0f0" strokeOpacity="0.12" strokeWidth="1"/>
-      <g id="gap" fill="#ffffff">
-        <polygon points="480,360 520,360 540,560 500,590 460,560" />
-        <polygon points="350,280 500,170 650,280 620,300 500,230 380,300" />
-      </g>
-      <polygon id="left-face" points="200,360 380,260 380,660 200,760"
-               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.5" strokeWidth="2" />
-      <polygon id="right-face" points="620,260 800,360 800,760 620,660"
-               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.5" strokeWidth="2" />
-      <polygon id="front-column" points="460,560 540,560 580,700 420,700"
-               fill="url(#gradFace)" stroke="#ffffff" strokeOpacity="0.45" strokeWidth="1"/>
-      <polygon id="bottom" points="300,820 500,720 700,820 500,920"
-               fill="url(#gradBottom)" opacity="0.95" />
-      <polygon points="200,360 380,260 500,360 320,460" fill="#bfefff" opacity="0.08"/>
-      <polygon points="500,360 620,260 800,360 680,460" fill="#bfefff" opacity="0.08"/>
-      <polygon points="380,660 500,560 620,660 500,760" fill="#bfefff" opacity="0.06"/>
-      <g stroke="#ffffff" strokeOpacity="0.9" strokeWidth="1">
-        <polyline points="200,220 500,80 800,220"/>
-        <polyline points="200,360 380,260 500,360"/>
-        <polyline points="500,360 620,260 800,360"/>
-        <polyline points="200,760 380,660 500,760 620,660 800,760"/>
-      </g>
+      <ellipse cx="250" cy="430" rx="120" ry="30" fill="rgba(0,0,0,0.25)" />
+      <polygon points="150,200 250,140 250,280 150,340" fill="url(#gradSide)" opacity="0.5"/>
+      <polygon points="350,200 250,140 250,280 350,340" fill="url(#gradSide)" opacity="0.5"/>
+      <polygon points="150,200 250,140 350,200 250,260" fill="url(#gradTop)"/>
+      <polygon points="150,200 250,260 250,400 150,340" fill="url(#gradSide)"/>
+      <polygon points="350,200 250,260 250,400 350,340" fill="url(#gradSide)"/>
+      <polygon points="150,340 250,400 350,340 250,280" fill="url(#gradBottom)"/>
     </svg>
   ),
   'logo-1': (props: SVGProps<SVGSVGElement>) => (
