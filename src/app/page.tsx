@@ -31,7 +31,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col">
-      <section className="w-full bg-background dark:bg-secondary/20">
+      <section className="w-full bg-background dark:bg-transparent">
         <div className="container mx-auto max-w-7xl px-4 py-24 md:py-32">
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="space-y-6 text-center md:text-right">
