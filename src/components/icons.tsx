@@ -2,14 +2,20 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 86.6" {...props}>
-      <g opacity="0.8">
-        <path fill="#6c4ce3" d="M50 0L25 14.43v28.87L0 57.73l25 14.44L50 86.6l25-14.43V43.3L50 28.87 25 43.3v-14.44L50 14.43 75 28.87v14.43L50 57.73l25-14.43L100 28.87 75 14.43 50 0z"/>
-        <path fill="#46a3d9" d="M50 28.87L25 43.3v14.43L50 72.17l25-14.44V43.3L50 28.87z"/>
-        <path fill="#f3732a" d="M25 14.43L0 28.87l25 14.43v28.87l-25-14.44v-28.87L25 14.43z"/>
-        <path fill="#fcdb1f" d="M75 14.43l25 14.44-25 14.43v28.87l25-14.43v-28.87L75 14.43z"/>
-        <path fill="#da1e3c" d="M75 43.3l25 14.43L75 72.17V43.3z"/>
-        <path fill="#28256a" d="M25 43.3l-25 14.44L25 72.17V43.3z"/>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 98" {...props}>
+      <g>
+        {/* Top Face - Slightly up */}
+        <path fill="#f3732a" fillOpacity="0.7" d="M54 0 L28 15 L54 30 L80 15 L54 0Z"/>
+        {/* Left Face - Slightly left */}
+        <path fill="#6c4ce3" fillOpacity="0.7" d="M26 17 L0 32 L26 47 L52 32 L26 17Z"/>
+        {/* Right Face - Slightly right */}
+        <path fill="#fcdb1f" fillOpacity="0.7" d="M56 32 L82 47 L108 32 L82 17 L56 32Z"/>
+        {/* Bottom Left Face - Slightly left and down */}
+        <path fill="#28256a" fillOpacity="0.7" d="M26 51 L0 66 L26 81 L52 66 L26 51Z"/>
+        {/* Bottom Right Face - Slightly right and down */}
+        <path fill="#da1e3c" fillOpacity="0.7" d="M56 66 L82 81 L108 66 L82 51 L56 66Z"/>
+        {/* Bottom Face - Slightly down */}
+        <path fill="#46a3d9" fillOpacity="0.7" d="M54 68 L28 83 L54 98 L80 83 L54 68Z"/>
       </g>
     </svg>
   ),
