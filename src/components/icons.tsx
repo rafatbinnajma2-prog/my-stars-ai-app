@@ -2,16 +2,30 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" {...props}>
-      <ellipse cx="250" cy="420" rx="90" ry="20" fill="#999" opacity="0.3"/>
-      <polygon points="200,150 300,150 350,190 250,250 150,190" fill="#6ec8d9"/>
-      <polygon points="150,190 200,150 200,270 150,310" fill="#5b3f9a"/>
-      <polygon points="300,150 350,190 350,310 300,270" fill="#d93732"/>
-      <polygon points="200,270 300,270 250,350" fill="#f48a4b"/>
-      <polygon points="120,170 200,120 200,150 150,190" fill="#39489c"/>
-      <polygon points="300,120 380,170 350,190 300,150" fill="#f4d028"/>
-      <polygon points="240,230 260,230 260,270 240,270" fill="white"/>
-      <polygon points="220,250 280,250 280,270 220,270" fill="white"/>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" {...props}>
+      <ellipse cx="500" cy="820" rx="220" ry="50" fill="#bfbfbf" opacity="0.28"/>
+      <polygon id="top" points="500,170 700,280 500,390 300,280" fill="#83d3df" />
+      <polygon id="right-flap" points="700,280 820,220 820,420 700,500" fill="#f4d028" opacity="0.98" />
+      <polygon id="left-flap" points="300,280 180,220 180,420 300,500" fill="#2f44b0" opacity="0.98" />
+      <polygon id="left-face" points="300,500 500,390 500,690 300,800" fill="#6f3f9a" opacity="0.95" />
+      <polygon id="right-face" points="500,390 700,500 700,800 500,690" fill="#d93a3a" opacity="0.95" />
+      <polygon id="bottom" points="350,820 500,740 650,820 500,900" fill="#f48a4b" />
+      <polygon points="500,170 700,280 500,390 300,280" fill="#0b6f9a" opacity="0.10"/>
+      <polygon points="500,170 700,280 700,500 500,390" fill="#ffb61a" opacity="0.10"/>
+      <polygon points="300,500 500,390 500,690 300,800" fill="#000000" opacity="0.06"/>
+      <polygon points="500,390 700,500 700,800 500,690" fill="#000000" opacity="0.04"/>
+      <g fill="#ffffff">
+        <rect x="480" y="440" width="40" height="120" rx="4" />
+        <rect x="420" y="470" width="160" height="40" rx="4" />
+      </g>
+      <g stroke="#000000" strokeOpacity="0.03" fill="none" strokeWidth="1">
+        <polygon points="500,170 700,280 500,390 300,280"/>
+        <polygon points="300,280 180,220 180,420 300,500"/>
+        <polygon points="700,280 820,220 820,420 700,500"/>
+        <polygon points="300,500 500,390 500,690 300,800"/>
+        <polygon points="500,390 700,500 700,800 500,690"/>
+        <polygon points="350,820 500,740 650,820 500,900"/>
+      </g>
     </svg>
   ),
   'logo-1': (props: SVGProps<SVGSVGElement>) => (
