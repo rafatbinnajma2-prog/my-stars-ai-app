@@ -2,15 +2,15 @@ import type { SVGProps } from 'react';
 
 export const Icons = {
   logo: (props: SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
-      <rect width="256" height="256" fill="none"/>
-      <path d="M72,48.00005,24.0001,72V184l48,23.99995,48-24V160" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <path d="M72,48.00005,168,16.00005l64,32V168l-48,24-48,24" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <path d="M168,16.00005,232,48.00005V168" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <line x1="120" y1="136" x2="168" y2="112" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <line x1="120" y1="184" x2="168" y2="216" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <line x1="168" y1="112" x2="232" y2="80" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
-      <line x1="168" y1="16" x2="72" y2="48" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="16"/>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 86.6" {...props}>
+      <g opacity="0.8">
+        <path fill="#6c4ce3" d="M50 0L25 14.43v28.87L0 57.73l25 14.44L50 86.6l25-14.43V43.3L50 28.87 25 43.3v-14.44L50 14.43 75 28.87v14.43L50 57.73l25-14.43L100 28.87 75 14.43 50 0z"/>
+        <path fill="#46a3d9" d="M50 28.87L25 43.3v14.43L50 72.17l25-14.44V43.3L50 28.87z"/>
+        <path fill="#f3732a" d="M25 14.43L0 28.87l25 14.43v28.87l-25-14.44v-28.87L25 14.43z"/>
+        <path fill="#fcdb1f" d="M75 14.43l25 14.44-25 14.43v28.87l25-14.43v-28.87L75 14.43z"/>
+        <path fill="#da1e3c" d="M75 43.3l25 14.43L75 72.17V43.3z"/>
+        <path fill="#28256a" d="M25 43.3l-25 14.44L25 72.17V43.3z"/>
+      </g>
     </svg>
   ),
 };
